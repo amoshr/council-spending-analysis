@@ -1,0 +1,44 @@
+SQL evidence - output of sql/11_evidence_queries.sql
+Runs 1, 2 and 4 = normal loads (a rerun gives identical counts, no duplicates). Run 3 = deliberate failure test (see sql_failure_test.txt).
+
+ run_id |      python_run_id      |            source_filename            | input_rows | accepted_rows | rejected_rows | review_rows | staged_rows | final_rows | final_recorded_gbp | status  
+--------+-------------------------+---------------------------------------+------------+---------------+---------------+-------------+-------------+------------+--------------------+---------
+      1 | 20261130T184318Z-524e75 | Local_Council_Spending_50000_rows.csv |      50000 |         49570 |           180 |         250 |       49570 |      49570 |       494674327.33 | SUCCESS
+      2 | 20261130T184318Z-524e75 | Local_Council_Spending_50000_rows.csv |      50000 |         49570 |           180 |         250 |       49570 |      49570 |       494674327.33 | SUCCESS
+      3 | 20261130T184318Z-524e75 | Local_Council_Spending_50000_rows.csv |      50000 |         49570 |           180 |         250 |       49565 |          0 |                    | FAILED
+      4 | 20261130T184318Z-524e75 | Local_Council_Spending_50000_rows.csv |      50000 |         49570 |           180 |         250 |       49570 |      49570 |       494674327.33 | SUCCESS
+
+              check_name              |         expected         |    actual    | failed_rows | passed 
+--------------------------------------+--------------------------+--------------+-------------+--------
+ budget_not_positive                  | 0                        |              |           0 | t
+ date_outside_export_period           | 2024-01-01 to 2026-09-30 |              |           0 | t
+ duplicate_transaction_id             | 0                        |              |           0 | t
+ invalid_payment_status               | 0                        |              |           0 | t
+ is_recorded_rule_mismatch            | 0                        |              |           0 | t
+ negative_spend                       | 0                        |              |           0 | t
+ non_gbp_currency                     | 0                        |              |           0 | t
+ null_required_fields                 | 0                        |              |           0 | t
+ python_reported_reconciled           | true                     | true         |           0 | t
+ python_rows_reconcile_to_source      | 50000                    | 50000        |           0 | t
+ staged_recorded_spend_matches_python | 494674327.33             | 494674327.33 |           0 | t
+ staged_rows_match_python             | 49570                    | 49570        |           0 | t
+
+         source         | recorded_gbp 
+------------------------+--------------
+ python quality_summary | 494674327.33
+ fact_spend             | 494674327.33
+ vw_variance_register   | 494674327.33
+ vw_monthly_spend       | 494674327.33
+ vw_procurement_mix     | 494674327.33
+ vw_supplier_share      | 494674327.33
+ vw_funding_mix         | 494674327.33
+
+    council_name     | transactions | paid_value_pct | approved_value_pct | pending_value_pct | under_review_value_pct | cancelled_value_pct | missing_supplier_pct | load_rejected_rows | load_review_rows 
+---------------------+--------------+----------------+--------------------+-------------------+------------------------+---------------------+----------------------+--------------------+------------------
+ Eastford Council    |         8104 |          20.10 |              21.99 |             21.04 |                  20.02 |               16.85 |                 1.32 |                180 |              250
+ Greenvale Council   |         8279 |          18.75 |              21.80 |             17.41 |                  18.97 |               23.06 |                 1.16 |                180 |              250
+ Northbridge Borough |         8360 |          23.04 |              16.22 |             20.99 |                  19.82 |               19.92 |                 1.28 |                180 |              250
+ Rivermouth Council  |         8237 |          22.89 |              18.50 |             16.26 |                  20.66 |               21.68 |                 1.34 |                180 |              250
+ Southmoor Council   |         8407 |          18.52 |              20.05 |             19.98 |                  22.32 |               19.13 |                 1.14 |                180 |              250
+ Westhaven Council   |         8183 |          22.94 |              18.51 |             20.84 |                  19.35 |               18.35 |                 1.59 |                180 |              250
+

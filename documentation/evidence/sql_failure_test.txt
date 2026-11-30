@@ -1,0 +1,12 @@
+Run 3 = deliberate failure test: 5 rows deleted from staging before CALL.
+Checks read Python's real counts, so the run FAILED and fact_spend was left unchanged.
+
+              check_name              |   expected   |    actual    | failed_rows | passed 
+--------------------------------------+--------------+--------------+-------------+--------
+ staged_rows_match_python             | 49570        | 49565        |           5 | f
+ staged_recorded_spend_matches_python | 494674327.33 | 494656471.60 |           1 | f
+
+ fact_rows_after_failed_run 
+----------------------------
+                      49570
+

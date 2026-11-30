@@ -1,7 +1,63 @@
 metric,value
+run_id,20261130T184318Z-524e75
+run_timestamp_utc,2026-11-30T18:43:18+00:00
+source_filename,Local_Council_Spending_50000_rows.csv
+source_sha256,89c5186319137fcc7ef29b2ff1ec630bae00384118d9aaeefeecaa1779b1765f
 source_rows,50000
+source_columns,14
 accepted_rows,49570
+rejected_rows,180
+review_rows,250
+reject_rate_pct,0.36
+reconciled,True
 rejected_INVALID_DATE,180
 review_NEGATIVE_SPEND,250
+null_raw_transaction_id,0
+null_raw_transaction_date,0
+null_raw_council_name,0
+null_raw_department,0
+null_raw_spend_category,0
+null_raw_supplier_name,650
+null_raw_description,0
+null_raw_spend_type,0
+null_raw_payment_status,0
+null_raw_procurement_method,0
+null_raw_funding_source,0
+null_raw_currency,0
+profile_duplicate_ids,0
+profile_actual_min_gbp,-250.00
+profile_actual_max_gbp,449980.12
+profile_budget_min_gbp,64.86
+profile_budget_max_gbp,617525.25
+profile_non_numeric_actual,0
+profile_non_numeric_budget,0
+profile_council_name:'Southmoor Council',8475
+profile_council_name:'Northbridge Borough',8428
+profile_council_name:'Greenvale Council',8354
+profile_council_name:'Rivermouth Council',8304
+profile_council_name:'Westhaven Council',8250
+profile_council_name:'Eastford Council',8189
+profile_payment_status:'Under Review',10047
+profile_payment_status:'Paid',9966
+profile_payment_status:'Approved',9930
+profile_payment_status:'Pending',9929
+profile_payment_status:'Cancelled',9828
+profile_payment_status:'paid ',300
+profile_currency:'GBP',50000
+profile_procurement_method:'Framework',10150
+profile_procurement_method:'Purchase Order',9988
+profile_procurement_method:'Direct Award',9986
+profile_procurement_method:'Grant',9971
+profile_procurement_method:'Competitive Tender',9905
+profile_funding_source:'Capital Programme',12609
+profile_funding_source:'Housing Fund',12549
+profile_funding_source:'Public Health Grant',12469
+profile_funding_source:'General Fund',12373
+profile_spend_type:'Capital',25083
+profile_spend_type:'Revenue',24917
+mapping_payment_status:'paid '->'Paid',300
 missing_supplier_rows,646
-reconciled,True
+high_value_rows_recorded,1153
+recorded_spend_gbp,494674327.33
+min_transaction_date,2024-01-01
+max_transaction_date,2026-09-26

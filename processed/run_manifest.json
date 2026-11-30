@@ -1,0 +1,12 @@
+{
+  "run_id": "20261130T184318Z-524e75",
+  "run_timestamp_utc": "2026-11-30T18:43:18+00:00",
+  "source_filename": "Local_Council_Spending_50000_rows.csv",
+  "source_sha256": "89c5186319137fcc7ef29b2ff1ec630bae00384118d9aaeefeecaa1779b1765f",
+  "outputs_sha256": {
+    "processed/clean_council_spend.csv": "b3e85df2be22b14bc43fc0b0261c6b5aa851618c5d97b08c3a37e7818c07cfcc",
+    "rejected/rejected_council_spend.csv": "8a5829743a1923de6e9b12b18ea29a1d269a759ed8fb6983d966db8f36b54aa0",
+    "rejected/review_council_spend.csv": "1acfb8469891530d3609ccbafc8d36be60f28f07b4af83a5dc9ef4b266f00318",
+    "processed/mappings_applied.csv": "fed6cfad8efd5e65928167e450dd1d95953c70d375f62a20d7b999eeeba50ef0"
+  }
+}

@@ -1,4 +1,4 @@
-# Environment used for 01_council_cleaning.ipynb
-# Python 3.14.6 (Anaconda, Windows 64-bit)
-pandas==3.0.3
-numpy==2.4.6
+# Python 3.12+ (tested on 3.13; original build on Anaconda 3.14, Windows 64-bit)
+pandas>=2.2
+numpy>=1.26
+psycopg[binary]>=3.1   # PostgreSQL driver used by 02_load_to_postgres.py
