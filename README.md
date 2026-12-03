@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.png" alt="Council Spending Pipeline: audit-ready cleaning, SQL validation and a Power BI dashboard for six councils" width="100%">
+  <img src="banner.png" alt="Council Spending Analysis: audit-ready cleaning, SQL validation and a Power BI dashboard for six councils" width="100%">
 </p>
 
 <p align="center">
